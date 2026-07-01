@@ -1,0 +1,347 @@
+[
+  {
+    "path": ".gitignore",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=.gitignore",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "AGENTS.md",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=AGENTS.md",
+    "mime": "text/markdown"
+  },
+  {
+    "path": "CLAUDE.md",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=CLAUDE.md",
+    "mime": "text/markdown"
+  },
+  {
+    "path": "README.md",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=README.md",
+    "mime": "text/markdown"
+  },
+  {
+    "path": "eslint.config.mjs",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=eslint.config.mjs",
+    "mime": "application/javascript"
+  },
+  {
+    "path": "next.config.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=next.config.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "package-lock.json",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=package-lock.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "package.json",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=package.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "postcss.config.mjs",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=postcss.config.mjs",
+    "mime": "application/javascript"
+  },
+  {
+    "path": "tsconfig.json",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=tsconfig.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "public/bg-loop.gif",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Fbg-loop.gif",
+    "mime": "image/gif"
+  },
+  {
+    "path": "public/file.svg",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Ffile.svg",
+    "mime": "image/svg+xml"
+  },
+  {
+    "path": "public/globe.svg",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Fglobe.svg",
+    "mime": "image/svg+xml"
+  },
+  {
+    "path": "public/hero-bg.mp4",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Fhero-bg.mp4",
+    "mime": "video/mp4"
+  },
+  {
+    "path": "public/intro.mp4",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Fintro.mp4",
+    "mime": "video/mp4"
+  },
+  {
+    "path": "public/logo.jpg",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Flogo.jpg",
+    "mime": "image/jpeg"
+  },
+  {
+    "path": "public/next.svg",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Fnext.svg",
+    "mime": "image/svg+xml"
+  },
+  {
+    "path": "public/rekvon-logo.png",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Frekvon-logo.png",
+    "mime": "image/png"
+  },
+  {
+    "path": "public/vercel.svg",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Fvercel.svg",
+    "mime": "image/svg+xml"
+  },
+  {
+    "path": "public/window.svg",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fpublic%2Fwindow.svg",
+    "mime": "image/svg+xml"
+  },
+  {
+    "path": "src/app/globals.css",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fglobals.css",
+    "mime": "text/css"
+  },
+  {
+    "path": "src/app/icon.png",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Ficon.png",
+    "mime": "image/png"
+  },
+  {
+    "path": "src/app/layout.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Flayout.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/components/AIProviderSelector.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fcomponents%2FAIProviderSelector.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/components/FallingStars.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fcomponents%2FFallingStars.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/components/FallingThumbnails.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fcomponents%2FFallingThumbnails.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/components/Header.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fcomponents%2FHeader.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/components/OutputSection.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fcomponents%2FOutputSection.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/components/ProgressTracker.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fcomponents%2FProgressTracker.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/components/TranscriptInput.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fcomponents%2FTranscriptInput.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/lib/api-keys.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fapi-keys.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/audio-utils.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Faudio-utils.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/chunker.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fchunker.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/cooldowns.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fcooldowns.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/duration.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fduration.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/generate-prompts.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fgenerate-prompts.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/logger.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Flogger.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/novel-genres.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fnovel-genres.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/novel-prompts.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fnovel-prompts.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/prompts.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fprompts.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/scene-splitter.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fscene-splitter.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/top10-categories.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Ftop10-categories.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/top10-prompts.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Ftop10-prompts.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/types.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Ftypes.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/lib/usage.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Flib%2Fusage.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/about/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fabout%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/audio/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Faudio%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/contact/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fcontact%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/logs/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Flogs%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/novel/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fnovel%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/research/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fresearch%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/rewriter/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Frewriter%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/settings/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fsettings%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/top10/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Ftop10%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/youtube/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fyoutube%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/api/audio/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Faudio%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/fetch-page/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Ffetch-page%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/generate/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Fgenerate%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/novel/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Fnovel%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/research/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Fresearch%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/rewrite/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Frewrite%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/top10/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Ftop10%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/vision/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Fvision%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/api/youtube/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Fyoutube%2Froute.ts",
+    "mime": "video/mp2t"
+  },
+  {
+    "path": "src/app/services/community/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fservices%2Fcommunity%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/services/creators/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fservices%2Fcreators%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/services/growth/page.tsx",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fservices%2Fgrowth%2Fpage.tsx",
+    "mime": "application/octet-stream"
+  },
+  {
+    "path": "src/app/api/novel/image/route.ts",
+    "link": "https://vercel.com/api/v7/deployments/dpl_47xqYqsFBPTcUyXdv4ZdTPLnKweZ/files/get?path=%2Fsrc%2Fapp%2Fapi%2Fnovel%2Fimage%2Froute.ts",
+    "mime": "video/mp2t"
+  }
+]

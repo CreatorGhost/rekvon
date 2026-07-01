@@ -1,0 +1,457 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   REKVON — "Midnight Reel" design system
+   Cinematic editorial. One blade of vermillion on warm near-black.
+   No glassmorphism. No rainbow gradients. Texture over glow.
+   ========================================================================== */
+
+:root {
+  /* — Ink (warm near-blacks) — */
+  --ink:        #0a0908;
+  --ink-2:      #100e0c;
+  --ink-3:      #16120e;
+  --surface:    #131019;  /* unused-ish; kept warm */
+  --surface-1:  #14110d;
+  --surface-2:  #1b1611;
+
+  /* — Bone (warm filmic foreground, never pure white) — */
+  --bone:       #ece4d6;
+  --bone-dim:   #a89d8c;
+  /* --ash lightened to clear WCAG 1.4.3 (~5.2:1 on ink) so it is safe for
+     small informational text, not just decoration. */
+  --ash:        #8a8175;
+  --ash-2:      #443f37;
+
+  /* — Hairlines — */
+  --line:       rgba(236, 228, 214, 0.10);
+  --line-2:     rgba(236, 228, 214, 0.16);
+  --line-strong:rgba(236, 228, 214, 0.24);
+
+  /* — Vermillion (the single accent) — */
+  --red:        #e2362b;
+  --red-bright: #ff4438;
+  --red-deep:   #a3160f;
+  /* Filled buttons put WHITE text on red; --red is only ~4.4:1 (fails WCAG
+     1.4.3 AA at 14px). --red-cta is a hair darker → ~4.7:1 with white, while
+     reading as the same vermillion. Used for solid CTA backgrounds only;
+     --red stays the accent for text/borders on dark. */
+  --red-cta:    #d8332a;
+  --ember:      #ff6a3d;   /* warm sibling, used only in rare red gradients */
+
+  /* — Semantic status (muted, used only for app states) — */
+  --success:    #5fb98a;
+  --warning:    #e6a23c;
+  --danger:     #ff5247;
+
+  /* — Legacy-token bridge: existing app components read these.
+       Mapping them to the new palette upgrades the whole app at once. — */
+  --background:    var(--ink);
+  --foreground:    var(--bone);
+  --card:          rgba(236, 228, 214, 0.025);
+  --card-border:   var(--line);
+  --primary:       var(--red);
+  --primary-hover: var(--red-bright);
+  --accent:        var(--ember);
+  --muted:         var(--bone-dim);
+
+  /* — Motion — */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur: 720ms;
+
+  --shadow-low:  0 1px 2px rgba(0,0,0,0.4);
+  --shadow-mid:  0 18px 40px -24px rgba(0,0,0,0.8);
+  --shadow-high: 0 40px 80px -32px rgba(0,0,0,0.85);
+}
+
+@theme inline {
+  --color-ink:        var(--ink);
+  --color-ink-2:      var(--ink-2);
+  --color-ink-3:      var(--ink-3);
+  --color-surface-1:  var(--surface-1);
+  --color-surface-2:  var(--surface-2);
+  --color-bone:       var(--bone);
+  --color-bone-dim:   var(--bone-dim);
+  --color-ash:        var(--ash);
+  --color-line:        var(--line);
+  --color-line-2:      var(--line-2);
+  --color-line-strong: var(--line-strong);
+  --color-red:        var(--red);
+  --color-red-bright: var(--red-bright);
+  --color-red-deep:   var(--red-deep);
+  --color-red-cta:    var(--red-cta);
+  --color-ember:      var(--ember);
+
+  --color-background:  var(--background);
+  --color-foreground:  var(--foreground);
+  --color-card:        var(--card);
+  --color-card-border: var(--card-border);
+  --color-primary:     var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent:      var(--accent);
+  --color-muted:       var(--muted);
+  --color-success:     var(--success);
+  --color-danger:      var(--danger);
+  --color-warning:     var(--warning);
+
+  --font-sans:    var(--font-geist-sans);
+  --font-mono:    var(--font-geist-mono);
+  --font-display: var(--font-bricolage);
+  --font-serif:   var(--font-fraunces);
+}
+
+/* ── Base ── */
+* {
+  transition-timing-function: var(--ease-out);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  /* Kill the mobile rubber-band bounce: it squeezed the fixed header on a hard
+     scroll-up, and prevents pull-to-refresh from nuking an in-progress tool run. */
+  overscroll-behavior: none;
+}
+
+body {
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-feature-settings: "ss01", "cv01";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--red);
+  color: #fff;
+}
+
+/* Warm filmic base wash behind everything */
+.reel-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 80% at 50% -10%, rgba(226, 54, 43, 0.10) 0%, transparent 42%),
+    radial-gradient(80% 60% at 100% 0%, rgba(255, 106, 61, 0.05) 0%, transparent 50%),
+    linear-gradient(180deg, var(--ink) 0%, #070605 100%);
+}
+
+/* ── Film grain (the cinematic signature) ── */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: var(--ink); }
+::-webkit-scrollbar-thumb { background: var(--ash-2); border-radius: 0; border: 3px solid var(--ink); }
+::-webkit-scrollbar-thumb:hover { background: var(--ash); }
+* { scrollbar-width: thin; scrollbar-color: var(--ash-2) transparent; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ── Focus (accessible, sharp) ── */
+:focus-visible {
+  outline: 2px solid var(--red-bright);
+  outline-offset: 2px;
+}
+input:focus, textarea:focus, select:focus { outline: none; }
+
+/* ============================================================================
+   Typography
+   ========================================================================== */
+.font-display { font-family: var(--font-bricolage), var(--font-geist-sans), sans-serif; }
+.font-editorial { font-family: var(--font-fraunces), Georgia, serif; }
+
+.kicker {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--bone-dim);
+  font-weight: 500;
+}
+/* Small mono labels use the brighter red: --red is ~4.4:1 on ink-2, below
+   WCAG 1.4.3 for this size; --red-bright clears it at ~5.7:1. Large display
+   text (.em-serif etc.) stays on --red, where 3:1 suffices. */
+.kicker-red { color: var(--red-bright); }
+
+/* Cinematic display headline */
+.display {
+  font-family: var(--font-bricolage), var(--font-geist-sans), sans-serif;
+  font-weight: 800;
+  line-height: 0.94;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.index-num {
+  font-family: var(--font-geist-mono), monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+/* Editorial italic emphasis word */
+.em-serif {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Outlined ghost numerals for big indices */
+.ghost-num {
+  font-family: var(--font-bricolage), sans-serif;
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--line-2);
+  line-height: 0.8;
+  user-select: none;
+}
+
+/* ============================================================================
+   Layout helpers
+   ========================================================================== */
+.rule { height: 1px; background: var(--line); width: 100%; }
+.rule-red { height: 1px; background: linear-gradient(90deg, var(--red), transparent); }
+.v-rule { width: 1px; background: var(--line); }
+
+.hair-top { border-top: 1px solid var(--line); }
+.hair-bottom { border-bottom: 1px solid var(--line); }
+
+/* Editorial column guides (decorative) */
+.col-guides {
+  position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background-image: linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 25% 100%;
+  opacity: 0.5;
+  mask-image: linear-gradient(180deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+/* ============================================================================
+   Surfaces (replaces glassmorphism with crisp filmic panels)
+   ========================================================================== */
+.panel {
+  background: linear-gradient(180deg, rgba(236,228,214,0.035) 0%, rgba(236,228,214,0.012) 100%);
+  border: 1px solid var(--line);
+}
+.panel-hover {
+  transition: border-color 420ms var(--ease-out), background 420ms var(--ease-out), transform 420ms var(--ease-out);
+}
+.panel-hover:hover {
+  border-color: var(--line-strong);
+  background: linear-gradient(180deg, rgba(236,228,214,0.06) 0%, rgba(236,228,214,0.02) 100%);
+}
+
+/* Legacy class bridges so untouched components inherit the new look */
+.glass, .glass-strong, .glass-card {
+  background: linear-gradient(180deg, rgba(236,228,214,0.035) 0%, rgba(236,228,214,0.012) 100%);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.glass-strong { background: rgba(12, 10, 8, 0.72); }
+.glass-card:hover { border-color: var(--line-2); }
+
+/* ============================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+  position: relative;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-weight: 600; font-size: 0.875rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 2px;
+  transition: transform 360ms var(--ease-out), background 280ms, color 280ms, border-color 280ms;
+  will-change: transform;
+}
+.btn-primary {
+  background: var(--red-cta); color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.06);
+}
+.btn-primary:hover { background: var(--red); }
+.btn-ghost {
+  background: transparent; color: var(--bone);
+  border: 1px solid var(--line-2);
+}
+.btn-ghost:hover { border-color: var(--bone); background: rgba(236,228,214,0.04); }
+button:active:not(:disabled) { transform: scale(0.985); }
+
+/* Animated link underline */
+.link-underline {
+  position: relative;
+}
+.link-underline::after {
+  content: ""; position: absolute; left: 0; bottom: -2px; height: 1px; width: 100%;
+  background: currentColor; transform: scaleX(0); transform-origin: right;
+  transition: transform 420ms var(--ease-out);
+}
+.link-underline:hover::after { transform: scaleX(1); transform-origin: left; }
+
+/* ============================================================================
+   Motion — scroll reveals (driven by IntersectionObserver / Reveal.tsx)
+   ========================================================================== */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 900ms var(--ease-out),
+    transform 900ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: transform, opacity;
+}
+[data-reveal="fade"] { transform: none; }
+[data-reveal="left"]  { transform: translateX(-28px); }
+[data-reveal="right"] { transform: translateX(28px); }
+[data-reveal="scale"] { transform: scale(0.96); }
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Clip-up reveal for headline lines */
+.line-mask { overflow: hidden; }
+.line-mask > * {
+  display: block;
+  transform: translateY(110%);
+  transition: transform 1000ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.line-mask.is-visible > * { transform: translateY(0); }
+
+/* ── Marquee ── */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: inline-flex; white-space: nowrap;
+  animation: marquee var(--marquee-dur, 38s) linear infinite;
+  will-change: transform;
+}
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* ── Scroll-driven parallax (progressive enhancement) ── */
+@keyframes rise { from { transform: translateY(6%); } to { transform: translateY(-6%); } }
+@keyframes fade-rise { from { opacity: 0.35; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+@supports (animation-timeline: view()) {
+  .parallax-slow {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: cover;
+  }
+}
+
+/* ── Spinner / status ── */
+@keyframes pulse-dot { 0%,100% { opacity: 0.25; transform: scale(0.8);} 50% { opacity: 1; transform: scale(1);} }
+@keyframes processing { 0%,100% { box-shadow: inset 0 0 0 1px var(--line); } 50% { box-shadow: inset 0 0 0 1px var(--red); } }
+.processing-glow { animation: processing 2s ease-in-out infinite; }
+
+/* Soft caret blink for hero */
+@keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+
+/* ============================================================================
+   Forms (refined, filmic)
+   ========================================================================== */
+input, textarea, select { font-family: inherit; }
+.field {
+  width: 100%;
+  background: rgba(236,228,214,0.025);
+  border: 1px solid var(--line);
+  color: var(--bone);
+  border-radius: 2px;
+  padding: 0.8rem 0.95rem;
+  font-size: 0.9rem;
+  transition: border-color 240ms var(--ease-out), background 240ms;
+}
+.field::placeholder { color: var(--ash); }
+.field:focus {
+  border-color: var(--red);
+  background: rgba(236,228,214,0.04);
+  /* visible 2px-equivalent focus indicator (WCAG 2.4.7) — border alone is thin */
+  box-shadow: 0 0 0 1px var(--red);
+}
+.field:disabled { opacity: 0.5; }
+select.field { appearance: none; cursor: pointer; }
+
+/* Old global focus ring (purple) removed; new one is sharper per-control */
+
+/* ============================================================================
+   Utility
+   ========================================================================== */
+.text-balance { text-wrap: balance; }
+.text-pretty { text-wrap: pretty; }
+.tnum { font-variant-numeric: tabular-nums; }
+.cv-auto { content-visibility: auto; contain-intrinsic-size: 1px 600px; }
+
+/* ============================================================================
+   Lumen system — the hero's grid + cursor-light, threaded site-wide so the
+   whole page shares one motif at three scales:
+   • LumenGrid    : the interactive hero (macro).
+   • .lumen-bg    : a faint dot-grid (same 34px spacing as the hero grid) baked
+     into marketing page backgrounds, so the lattice reads behind every section.
+   • .lumen-card  : a vermillion glow that tracks the cursor (--mx/--my) with an
+     igniting hairline edge — the hero's magnet interaction, localized to any
+     interactive surface. GPU-cheap, CSS-driven (see <LumenCard>).
+   ========================================================================== */
+.lumen-bg {
+  background-color: var(--ink);
+  background-image: radial-gradient(circle, rgba(236, 228, 214, 0.06) 1px, transparent 1.5px);
+  background-size: 34px 34px;
+}
+
+.lumen-card { position: relative; isolation: isolate; }
+.lumen-card__glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 360ms var(--ease-out);
+  background: radial-gradient(
+    var(--lumen-r, 220px) circle at var(--mx, 50%) var(--my, 50%),
+    rgba(226, 54, 43, 0.2),
+    rgba(226, 54, 43, 0.06) 42%,
+    transparent 70%
+  );
+}
+.lumen-card:hover .lumen-card__glow,
+.lumen-card:focus-within .lumen-card__glow { opacity: 1; }
+
+/* ============================================================================
+   Redesign variants (/redesign/*) — shared motion helpers
+   Scoped to rd-* so they can't affect the live site. SplitText line reveals
+   need an overflow-clip wrapper; the 3D variant needs preserved depth.
+   ========================================================================== */
+.rd-mask-line { overflow: hidden; }
+.rd-3d { transform-style: preserve-3d; }
+.rd-flat { transform: translateZ(0); }
+/* Hide the native cursor inside variants that paint their own film reticle. */
+.rd-cursor-none, .rd-cursor-none * { cursor: none; }
+
+/* ============================================================================
+   Reduced motion — honor the user
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  [data-reveal], .line-mask > * { opacity: 1 !important; transform: none !important; }
+  .marquee-track { animation: none !important; }
+  .parallax-slow { animation: none !important; }
+}
